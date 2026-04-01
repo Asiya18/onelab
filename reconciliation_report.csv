@@ -1,0 +1,8 @@
+category,transaction_id,details
+missing,TXN000002,"Present in left dataset, missing in right dataset (left_amount=132.23, left_date=2026-01-23 04:51:22)"
+extra,TXN000053,"Present in right dataset, extra vs left dataset (right_amount=49.99, right_date=2026-01-10 13:00:00)"
+extra,TXN001050,"Present in right dataset, extra vs left dataset (right_amount=77.77, right_date=2026-01-06 11:00:00)"
+amount_mismatch,TXN000003,"left=903.82, right=99.91, diff=803.91"
+date_issues,TXN000005,"left=2026-01-09 14:39:39, right=2026-02-13 14:39:39, reason=Transaction dates differ"
+duplicates,TXN000005,"dataset=right, count=2, duplicate_rows=1"
+unmatched_refunds,TXN000053,"Refund with no matching original (date=2026-01-10 13:00:00, amount=49.99)"
